@@ -1,0 +1,25 @@
+name: CommandLogs
+version: 1.0.0
+main: fun.devminecraft.commandlogs.CommandLogs
+api-version: '1.20'
+author: Dev-Minecraft
+description: Logs player, staff and console commands to daily audit files.
+commands:
+  commandlogs:
+    description: Manage and search command audit logs.
+    usage: /commandlogs <help|reload|lookup>
+    aliases: [clogs]
+    permission: commandlogs.admin
+permissions:
+  commandlogs.admin:
+    description: Allows managing and searching command logs.
+    default: op
+  commandlogs.view:
+    description: Allows viewing command log search results.
+    default: op
+  commandlogs.role.owner:
+    default: false
+  commandlogs.role.admin:
+    default: false
+  commandlogs.role.staff:
+    default: false
