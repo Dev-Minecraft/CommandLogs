@@ -31,3 +31,7 @@ Assign role nodes with LuckPerms. These nodes only set the audit label.
 
 ## Privacy
 Commands listed in `logging.sensitive-command-labels` are stored with their arguments replaced by `[REDACTED]`. Add any authentication, payment or secret-bearing command labels used by your server. Restrict access to the logs folder.
+
+
+## Build status
+The GitHub Actions workflow builds the plugin on every push and pull request. Tag a release with `v1.0.0` to publish the compiled JAR automatically.
