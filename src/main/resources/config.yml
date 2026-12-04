@@ -1,0 +1,31 @@
+logging:
+  players: true
+  console: true
+  cancelled-player-commands: false
+  include-unknown-commands: true
+  sensitive-command-labels:
+    - login
+    - l
+    - register
+    - reg
+    - changepassword
+    - cp
+    - password
+    - passwd
+    - authme
+  ignored-command-labels:
+    - commandlogs
+    - clogs
+  file-name: "commands-%date%.log"
+roles:
+  owner-permission: "commandlogs.role.owner"
+  admin-permission: "commandlogs.role.admin"
+  staff-permission: "commandlogs.role.staff"
+  owner-label: "OWNER"
+  admin-label: "ADMIN"
+  staff-label: "STAFF"
+  player-label: "PLAYER"
+  console-label: "CONSOLE"
+search:
+  default-lines: 30
+  max-lines: 100
