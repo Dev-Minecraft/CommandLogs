@@ -9,13 +9,12 @@ commands:
     description: Manage and search command audit logs.
     usage: /commandlogs <help|reload|lookup>
     aliases: [clogs]
-    permission: commandlogs.admin
 permissions:
   commandlogs.admin:
-    description: Allows managing and searching command logs.
+    description: Allows managing and reloading command logs.
     default: op
   commandlogs.view:
-    description: Allows viewing command log search results.
+    description: Allows searching command logs.
     default: op
   commandlogs.role.owner:
     default: false
